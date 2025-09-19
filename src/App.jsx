@@ -4,6 +4,10 @@ import Register from './components/Auth/Register';
 import Dashboard from './components/Dashboard/SweetsList';
 import AuthProvider from './contexts/AuthContext';
 import AboutUs from './components/Pages/AboutUs';
+import Menu from './components/Pages/Menu';
+import Specialties from './components/Pages/Specialties';
+import Contact from './components/Pages/Contact';
+
 
 function App() {
   return (
@@ -14,6 +18,9 @@ function App() {
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />
           <Route path="/about" element={<AboutUs />} />
+          <Route path="/menu" element={<Menu/>} />
+          <Route path="/specialties" element={<Specialties />} />
+          <Route path="/contact" element={<Contact />} />
         </Routes>
       </AuthProvider>
     </Router>
